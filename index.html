@@ -859,7 +859,6 @@ body::before{content:'';position:fixed;inset:0;pointer-events:none;z-index:-1;
       <div class="pgrid">
         <div class="pc rv"><div class="pc-shine"></div><div class="project-line"></div>
           <span class="pbdg">Agentic AI</span>
-          <div class="pico"></div>
           <div class="pname">Triage Agent — Autonomous GitHub Issue Management</div>
           <div class="pimp">Handles in seconds what used to take an engineer 20 minutes per issue</div>
           <div class="pdesc">Got tired of watching GitHub issues pile up with no owner and no label. Built a LangGraph state machine that reads every new issue, classifies it, assigns it to the right person, and auto-closes anything that's been sitting open for 5 business days with no activity. The same issue always routes to the same person — deterministic assignment so nobody gets ping-ponged.</div>
@@ -869,7 +868,6 @@ body::before{content:'';position:fixed;inset:0;pointer-events:none;z-index:-1;
         </div>
         <div class="pc rv"><div class="pc-shine"></div><div class="project-line"></div>
           <span class="pbdg">MLOps</span>
-          <div class="pico"></div>
           <div class="pname">Real-Time LLM Observability & Polling Pipeline</div>
           <div class="pimp">Continuous production LLM monitoring on multi-cloud GCP + AWS</div>
           <div class="pdesc">Production LLMs fail quietly — the model starts giving worse answers and nobody notices until users complain. This pipeline polls trace data from Arize every minute, runs each response through a Vertex AI judge model, and flags anything below threshold. Runs on GCP Cloud Run, deployed via Terraform, triggered on a schedule. Multi-cloud: built on AWS SageMaker, runs on GCP.</div>
@@ -879,7 +877,6 @@ body::before{content:'';position:fixed;inset:0;pointer-events:none;z-index:-1;
         </div>
         <div class="pc rv"><div class="pc-shine"></div><div class="project-line"></div>
           <span class="pbdg">LLM + RAG</span>
-          <div class="pico"></div>
           <div class="pname">AI-Powered Database Automation</div>
           <div class="pimp">Answers in 30 seconds what used to require a Jira ticket and a day's wait</div>
           <div class="pdesc">Built for the situation where someone needs a quick data answer but the data team is busy. Type a plain English question, get back a SQL query and its results. The key piece is schema-grounded RAG — the model sees live table definitions, foreign keys, and business rules before generating anything. Runs entirely locally with Ollama and Gemma, so no data leaves the machine.</div>
@@ -889,7 +886,6 @@ body::before{content:'';position:fixed;inset:0;pointer-events:none;z-index:-1;
         </div>
         <div class="pc rv"><div class="pc-shine"></div><div class="project-line"></div>
           <span class="pbdg">✦ Published</span>
-          <div class="pico">🔬</div>
           <div class="pname">Efficient Person Identification via Neural Networks</div>
           <div class="pimp">Published at BVRITHCON-2023 — Springer International Conference</div>
           <div class="pdesc">Started as my undergraduate thesis and turned into a published paper. Detects faces through two pipelines — Haar Cascade for speed, MTCNN for accuracy on difficult angles — and matches them against a criminal database with real-time alerts. Green for no record, red for a criminal history, orange for unknown. The paper compares both detection approaches on live video footage.</div>
@@ -899,7 +895,6 @@ body::before{content:'';position:fixed;inset:0;pointer-events:none;z-index:-1;
         </div>
         <div class="pc rv"><div class="pc-shine"></div><div class="project-line"></div>
           <span class="pbdg">Analytics</span>
-          <div class="pico"></div>
           <div class="pname">Smart Vending Machine Inventory & Profit Advisor</div>
           <div class="pimp">Turns supplier receipts into live inventory updates — no manual entry</div>
           <div class="pdesc">Vending operators spend more time on admin than they should. Upload a receipt photo or PDF and the system reads it with OCR, updates warehouse stock automatically, and flags machines that need restocking before they run out. Revenue is calculated from actual receipt costs — not catalog estimates — so the profit numbers reflect reality. Built with React, FastAPI, PostgreSQL, and Supabase.</div>
@@ -909,7 +904,6 @@ body::before{content:'';position:fixed;inset:0;pointer-events:none;z-index:-1;
         </div>
         <div class="pc rv"><div class="pc-shine"></div><div class="project-line"></div>
           <span class="pbdg">Research</span>
-          <div class="pico"></div>
           <div class="pname">CNN-Based Autism Detection via 4D fMRI</div>
           <div class="pimp">Early detection from brain scans — no manual feature engineering needed</div>
           <div class="pdesc">Ongoing research using 3D CNNs on resting-state fMRI data. The challenge is that fMRI is volumetric — 3D spatial data across time — so we treat temporal frames as input channels. Evaluation is deliberately focused on Recall, not just Accuracy: in medical screening, a missed case costs far more than a false positive. Subject-level data splits prevent leakage across train and test sets.</div>
@@ -920,7 +914,6 @@ body::before{content:'';position:fixed;inset:0;pointer-events:none;z-index:-1;
       
         <div class="pc rv"><div class="pc-shine"></div><div class="project-line"></div>
           <span class="pbdg">Real-Time ML</span>
-          <div class="pico"></div>
           <div class="pname">Multi-Camera Live Object Tracking</div>
           <div class="pimp">One operator monitoring 10+ live camera feeds simultaneously</div>
           <div class="pdesc">Significantly upgraded an open-source multi-camera tracking system — replaced Darknet and TensorFlow 1.14 with YOLOv8, added vehicle intelligence (color detection, plate OCR, vehicle type classification), and fixed a concurrency bug where shared tracker state was corrupting IDs across camera threads. Every camera gets its own Deep SORT instance now. Settings update live without restarting the server.</div>
@@ -945,7 +938,6 @@ body::before{content:'';position:fixed;inset:0;pointer-events:none;z-index:-1;
       </div>
       <div class="cert-grid">
         <div class="cert-card rv">
-          <div class="cert-icon"></div>
           <div class="cert-body">
             <div class="cert-issuer">Microsoft</div>
             <div class="cert-name">Azure AI Engineer Associate</div>
@@ -955,7 +947,6 @@ body::before{content:'';position:fixed;inset:0;pointer-events:none;z-index:-1;
           </div>
         </div>
         <div class="cert-card rv">
-          <div class="cert-icon"></div>
           <div class="cert-body">
             <div class="cert-issuer">Amazon Web Services (AWS)</div>
             <div class="cert-name">AWS Academy: Machine Learning Foundations</div>
@@ -965,7 +956,6 @@ body::before{content:'';position:fixed;inset:0;pointer-events:none;z-index:-1;
           </div>
         </div>
         <div class="cert-card rv">
-          <div class="cert-icon"></div>
           <div class="cert-body">
             <div class="cert-issuer">Amazon Web Services (AWS)</div>
             <div class="cert-name">AWS Academy: Cloud Architecting</div>
@@ -975,7 +965,6 @@ body::before{content:'';position:fixed;inset:0;pointer-events:none;z-index:-1;
           </div>
         </div>
         <div class="cert-card rv">
-          <div class="cert-icon"></div>
           <div class="cert-body">
             <div class="cert-issuer">IBM</div>
             <div class="cert-name">Python for Data Science</div>
@@ -985,7 +974,6 @@ body::before{content:'';position:fixed;inset:0;pointer-events:none;z-index:-1;
           </div>
         </div>
         <div class="cert-card rv">
-          <div class="cert-icon"></div>
           <div class="cert-body">
             <div class="cert-issuer">Amazon Web Services (AWS)</div>
             <div class="cert-name">AWS Academy: Cloud Foundations</div>
@@ -995,7 +983,6 @@ body::before{content:'';position:fixed;inset:0;pointer-events:none;z-index:-1;
           </div>
         </div>
         <div class="cert-card rv">
-          <div class="cert-icon"></div>
           <div class="cert-body">
             <div class="cert-issuer">Microsoft</div>
             <div class="cert-name">MTA: Introduction to Programming Using Python</div>
@@ -1065,7 +1052,7 @@ body::before{content:'';position:fixed;inset:0;pointer-events:none;z-index:-1;
           <h3 class="ctit">Open to Opportunities</h3>
           <p class="csub">Recent MS CS graduate at UNT. Available for AI/ML internships, research collaborations, and full-time roles. Let's create something extraordinary together.</p>
           <div class="citems">
-            <a href="mailto:satyasaiganeshyerramsetti@my.unt.edu" class="ci">
+            <a href="mailto:ganeshyss0916@gmail.com" class="ci">
               <span class="cii">✉</span>
               <div><div class="cil">Email</div><div class="civ">ganeshyss0916@gmail.com</div></div>
             </a>
